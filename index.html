@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fontana Village: The Driver's Village</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Fontana Village, North Carolina: nine miles from the Tail of the Dragon.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fontana Village">
+<meta property="og:title" content="Fontana Village: The Driver's Village">
+<meta property="og:description" content="Drive here. Stay a while. Nine miles from the Tail of the Dragon.">
+<meta property="og:image" content="https://raw.githubusercontent.com/paretcb/drivefontana-site/main/share-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A hairpin on the Tail of the Dragon with the words Drive here. Stay a while.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#0E141C;--cream:#F1EAD0;--tan:#C9A77C;--red:#E2573C;--lake:#59B9CC;--disp:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;--text:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--sw:max(100vw,181.2vh)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+.back body{visibility:hidden}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.55 var(--text);overflow-x:clip}
+.stage{position:relative;height:100%;min-height:600px;overflow:hidden;isolation:isolate}
+.scene{position:absolute;z-index:-2;right:0;bottom:0;width:var(--sw);aspect-ratio:1920/1060;transform-origin:50% 72%;animation:settle 3.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.09)}to{transform:none}}
+.pan{position:absolute;inset:0;transition:transform .6s ease-out}
+.pan>*{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lit{opacity:0;mix-blend-mode:screen;transition:opacity .3s}
+.day{opacity:0;transition:opacity 1.9s ease}
+.veil{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(14,20,28,.86) 0,rgba(14,20,28,.45) 34%,transparent 56%),linear-gradient(0deg,rgba(14,20,28,.8),transparent 15%);transition:opacity 1.6s}
+.dawn{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;background:radial-gradient(90% 80% at 66% 8%,rgba(255,214,150,.75),rgba(240,150,90,.25) 45%,transparent 75%);mix-blend-mode:screen}
+
+.bar{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(6vw,18px);height:58px;font-family:var(--disp);font-weight:600;letter-spacing:.2em;font-size:16px;border-bottom:1px solid rgba(241,234,208,.16)}
+.bar span:last-child{font-size:13px;letter-spacing:.22em;color:var(--tan)}
+.in{position:absolute;left:max(6vw,18px);top:calc(58px + clamp(18px,4.6vh,54px));width:min(66vw,1240px);transition:opacity .8s,transform .8s}
+h1{margin:0;font:600 clamp(40px,min(5.6vw,12vh),112px)/.95 var(--disp);letter-spacing:.02em;text-transform:uppercase;text-shadow:0 2px 24px rgba(8,12,18,.75);white-space:nowrap}
+.go{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end;margin-top:clamp(12px,2.6vh,26px)}
+label{display:block;font-family:var(--disp);font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:14px;color:var(--tan);margin-bottom:7px}
+.fld{position:relative;width:min(100%,380px)}
+input{width:100%;height:52px;border:1.5px solid rgba(241,234,208,.75);border-radius:2px;background:rgba(10,15,22,.72);color:var(--cream);font:500 18px/1 var(--text);letter-spacing:.06em;padding:0 74px 0 16px;backdrop-filter:blur(6px)}
+input:focus{outline:3px solid var(--lake);outline-offset:3px}
+.show{position:absolute;right:2px;bottom:2px;height:48px;min-width:64px;border:0;background:none;color:var(--cream);font:600 14px/1 var(--text);cursor:pointer}
+.btn{height:52px;padding:0 28px;border:0;border-radius:2px;background:var(--cream);color:var(--ink);font:600 16px/1 var(--text);letter-spacing:.02em;cursor:pointer}
+.btn:hover{background:#fff}
+:is(.btn,.show):focus-visible{outline:3px solid var(--lake);outline-offset:2px}
+.msg{margin:9px 0 0;font-size:14.5px;min-height:1.5em;text-shadow:0 1px 8px #000}
+.msg.bad{color:#FFB59F;font-weight:600}
+
+/* the roadside sign (made by gate/signs) stands behind the guardrail: the clip line is the top of the rail */
+.behind{clip-path:polygon(0 0,100% 0,100% 75.9%,97.4% 75.3%,94.8% 74.7%,92.7% 74%,90.6% 73.2%,88.5% 72.6%,85.9% 72.1%,83.3% 71.8%,78.1% 70.3%,73.4% 67.6%,0 67.6%)}
+.behind img{position:absolute;left:71.2%;bottom:24.4%;width:33%;height:auto;transform-origin:43% 100%;animation:strike 1.5s steps(1) 1}
+.sign{display:none}.sign img{display:block;width:100%;height:auto;animation:strike 1.5s steps(1) 1}
+@keyframes strike{0%{filter:brightness(.25)}9%{filter:none}12%{filter:brightness(.3)}20%{filter:brightness(.9)}23%{filter:brightness(.25)}38%{filter:none}41%{filter:brightness(.6)}44%{filter:none}}
+.fade{position:fixed;inset:0;z-index:5;background:var(--ink);opacity:0;pointer-events:none;transition:opacity .7s}
+
+.start .day,.start .dawn{opacity:1}.start .dawn{transition:opacity 1.3s;opacity:.9}.start .veil{opacity:.35}
+.start .in{opacity:0;transform:translateY(-14px)}
+.start .scene{animation:none;transform:scale(1.16);transition:transform 3.4s cubic-bezier(.4,0,.6,1)}
+.start .sign{opacity:0}
+.leave .fade{opacity:1}
+
+@media (min-aspect-ratio:19/10){.behind img{transform:scale(.92)}}
+@media (min-aspect-ratio:22/10){.behind img{transform:scale(.72)}}
+@media (max-width:900px),(max-aspect-ratio:12/10){
+.stage{min-height:690px}
+.scene{-webkit-mask-image:linear-gradient(transparent,#000 40%);mask-image:linear-gradient(transparent,#000 40%);--w:max(215vw,92vh);width:var(--w);right:auto;left:calc(50% - var(--w)*.63)}
+.bar span:last-child{display:none}
+.bar{justify-content:center}
+.in{left:18px;right:18px;top:calc(66px + 24.5*var(--e));width:auto;text-align:center;--e:min(1.9vw,.92vh)}
+h1{white-space:normal;font-size:min(14.5vw,8.6vh)}
+.go{justify-content:center;max-width:380px;margin:12px auto 0}.fld,.btn{width:100%}label{text-align:left;margin-bottom:5px}
+.msg{margin-top:6px}
+.behind{display:none!important}
+.sign{display:block;position:absolute;z-index:0;--c:.84;transition:opacity .9s .5s;left:50%;top:62px;height:calc(25*var(--e));--e:min(1.9vw,.92vh);width:calc(25*var(--e)/var(--c,.74)*1.25);margin-left:calc(25*var(--e)/var(--c,.74)*-.655);overflow:hidden;-webkit-mask-image:linear-gradient(#000 93%,transparent);mask-image:linear-gradient(#000 93%,transparent)}
+.veil{background:linear-gradient(180deg,rgba(14,20,28,.94) 0,rgba(14,20,28,.62) 45%,transparent 66%),linear-gradient(0deg,rgba(14,20,28,.75),transparent 12%)}
+.scene{animation:none}
+}
+@media (prefers-reduced-motion:reduce){.sign img,.behind img{animation:none}.stage .scene,.start .scene{animation:none;transition:none;transform:none}.pan{transition:none}}
+</style>
+</head>
+<body>
+<script>try{if(sessionStorage.fv)document.documentElement.className="back"}catch{}</script>
+<noscript><p style="padding:24px">Please turn on JavaScript to enter the site.</p></noscript>
+<main class="stage" id="stage">
+<div class="scene"><div class="pan" id="pan">
+<img src="img/gate-night.webp" alt="A Porsche driving out of a hairpin on the Tail of the Dragon at night, headlights on">
+<div class="behind"><img src="img/sign-4.webp" alt=""></div>
+<img class="lit" src="img/gate-lit.webp" alt="">
+<img class="day" src="img/gate-day.webp" alt="">
+</div></div>
+<div class="veil"></div><div class="dawn"></div>
+<div class="sign"><img src="img/sign-4.webp" alt="Roadside sign: Fontana Village, The Driver's Village. Pool, lake, cabins. Classic cars welcome."></div>
+<header class="bar"><span>FONTANA VILLAGE</span><span>TAIL OF THE DRAGON · US-129</span></header>
+<div class="in">
+<h1>Drive here. Stay&nbsp;a&nbsp;while.</h1>
+<form class="go" id="login" autocomplete="off" novalidate>
+<div class="fld"><label for="pw">Guest password</label><input id="pw" type="password" autocomplete="off" aria-describedby="msg"><button class="show" id="show" type="button" aria-pressed="false">Show</button></div>
+<button class="btn" type="submit">Start your engine</button>
+</form>
+<p class="msg" id="msg" role="status"></p>
+</div>
+<div class="fade"></div>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s),stage=$('#stage'),pw=$('#pw'),msg=$('#msg'),lit=$('.lit'),NOTE=msg.textContent;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=ms=>new Promise(r=>setTimeout(r,ms));
+// each letter typed turns the headlights up
+const beam=v=>{lit.style.opacity=v},wake=()=>beam(Math.min(1,pw.value.length*.13));
+pw.addEventListener('input',()=>{wake();msg.textContent=NOTE;msg.classList.remove('bad')});
+$('#show').onclick=e=>{const s=pw.type=='password';pw.type=s?'text':'password';e.target.textContent=s?'Hide':'Show';e.target.setAttribute('aria-pressed',s);pw.focus()};
+// The site is stored encrypted (AES-256). The password makes the key, here in the browser; nothing is sent anywhere.
+const LOCK={"salt":"DAZNleXfTUbnMu3u5imrVw==","rounds":600000,"site":"data/site.bin?0c064d95"},b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const keyFrom=async word=>new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(LOCK.salt),iterations:LOCK.rounds},await crypto.subtle.importKey('raw',new TextEncoder().encode(word),'PBKDF2',false,['deriveBits']),256));
+const page=fetch(LOCK.site).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);
+async function open(raw){const again=()=>fetch(LOCK.site).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null),d=await page||await again();if(!d)throw Error('offline');
+ const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+ const read=async b=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},key,b.slice(12));
+ return {html:new TextDecoder().decode(await read(d)),read}}
+function enter(o){window.fvRead=o.read;document.open();document.write(o.html);document.close()}
+const say=t=>{msg.textContent=t;msg.classList.add('bad');pw.focus()};
+let busy=false;
+$('#login').addEventListener('submit',async e=>{e.preventDefault();if(busy)return;
+ const word=pw.value.trim();if(!word)return say('Enter the password to start the car.');
+ busy=true;let o,raw;
+ try{raw=await keyFrom(word);o=await open(raw)}catch(x){busy=false;return say(x.message=='offline'?'The site did not load. Check your connection and try again.':"That password didn't work. Check the capital letters and try again.")}
+ try{sessionStorage.fv=btoa(String.fromCharCode(...raw))}catch{}
+ pw.blur();
+ if(!calm){beam(0);await wait(300);beam(1);await wait(220);beam(0);await wait(170)}
+ beam(1);await wait(calm?0:650);stage.classList.add('start');await wait(calm?700:2300);
+ stage.classList.add('leave');await wait(700);enter(o)});
+// already signed in on this tab (a refresh, or the Back button): go straight in
+(async()=>{let k;try{k=sessionStorage.fv}catch{}if(!k)return;
+ try{enter(await open(b64(k)))}catch{try{sessionStorage.removeItem('fv')}catch{}document.documentElement.className=''}})();
+if(!calm&&matchMedia('(hover:hover) and (min-width:901px)').matches)addEventListener('pointermove',e=>{$('#pan').style.transform=`scale(1.02) translate(${(.5-e.clientX/innerWidth)*1.2}%,${(.5-e.clientY/innerHeight)*1.2}%)`});
+}
+</script>
+</body>
+</html>
